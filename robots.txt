@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aitoolsforhrprofessionals.netlify.app/sitemap.xml
